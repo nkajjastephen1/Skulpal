@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "expo": "^53.0.22"
+  },
+  "devDependencies": {
+    "metro": "^0.83.1",
+    "metro-config": "^0.83.1",
+    "metro-core": "^0.83.1"
+  }
+}
